@@ -1,0 +1,75 @@
+<!DOCTYPE html><html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Цены мини-экскаватора — 80 р/час, смена 640 р, Калинковичи</title><meta name="description" content="Стоимость услуг мини-экскаватора: 80 рублей за час, минимальный заказ 2 часа — 160 рублей, смена 8 часов — 640 рублей. Доставка рассчитывается индивидуально.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css"></head><body>
+<header class="hd"><div class="wrap hd__in"><a class="lg" href="index.html"><i>МДВ</i><div><b>Мишкевич Д. В.</b><span>мини-экскаватор · Калинковичи</span></div></a><nav class="nav"><a href="index.html">Главная</a><a href="raboty.html">Работы</a><a href="tehnika.html">Техника</a><a href="ceny.html" class="on">Цены</a><a href="geografiya.html">Выезд</a><a href="kontakty.html">Контакты</a></nav><div class="hd__r"><a class="hd__tel" href="tel:+375336522187">+375 (33) 652-21-87</a><a class="btn btn--y" href="#zayavka">Заказать</a><button class="bg" aria-label="Меню"><svg width="20" height="14" viewBox="0 0 20 14" fill="none" stroke="#0B0B0C" stroke-width="2"><path d="M0 1h20M0 7h20M0 13h20"/></svg></button></div></div><div class="mnav"><a href="index.html">Главная</a><a href="raboty.html">Работы</a><a href="tehnika.html">Техника</a><a href="ceny.html" class="on">Цены</a><a href="geografiya.html">Выезд</a><a href="kontakty.html">Контакты</a><a class="btn btn--y btn--lg" href="tel:+375336522187">+375 (33) 652-21-87</a></div></header>
+<main><section class="hero"><div class="wrap">
+<div class="hero__in">
+<div><span class="tag tag--y">Цены</span>
+<h1>Прайс<br>без звонка</h1>
+<p class="hero__lead">Час, минимальный заказ и смена. Доставка считается отдельно — по расстоянию до объекта.</p>
+<div class="hero__btns"><a class="btn btn--y btn--lg" href="#zayavka">Вызвать экскаватор</a><a class="btn btn--lg" href="ceny.html">Цены и расчёт</a></div>
+</div>
+<div class="hero__fig"><img src="assets/img/trailer.jpg" alt="Перевозка техники на прицепе" fetchpriority="high"><div class="hero__badge">свой транспорт</div></div>
+</div></div></section><section class="sec "><div class="wrap">
+<div class="sec__hd rv"><div><span class="mono">01 — Прайс</span><h2>Стоимость работ</h2></div><p>Цены за работу техники. Доставка — отдельной строкой, потому что зависит от расстояния.</p></div>
+<table class="price rv">
+<caption>Услуги мини-экскаватора · Калинковичи</caption>
+<thead><tr><th>Позиция</th><th>Условия</th><th>Цена</th></tr></thead>
+<tbody>
+<tr><td><b>Час работы</b><small>Работа техники на объекте</small></td><td>От 1 часа в пересчёте</td><td>80 р</td></tr>
+<tr><td><b>Минимальный заказ</b><small>Выезд с минимальной загрузкой</small></td><td>2 часа</td><td>160 р</td></tr>
+<tr><td><b>Смена</b><small>Полный рабочий день</small></td><td>8 часов</td><td>640 р</td></tr>
+<tr><td><b>Доставка техники</b><small>Своим транспортом</small></td><td>По расстоянию до объекта</td><td>индивидуально</td></tr>
+</tbody></table>
+<p style="font-size:13.5px;color:var(--dim);margin-top:14px">Цены указаны за работу техники. Грунт, подъезд и объём влияют на время, а значит и на итог.</p></div></section><section class="sec sec--soft"><div class="wrap">
+<div class="sec__hd rv"><div><span class="mono">02 — Расчёт</span><h2>Посчитайте сами</h2></div><p>Ползунок по часам. Смена — это 8 часов, дальше снова по часам.</p></div>
+<div class="calc rv" id="calc">
+<div class="calc__f">
+<label class="mono" style="display:block;margin-bottom:10px">Сколько часов нужно</label>
+<input class="rng" id="hours" type="range" min="2" max="16" step="1" value="8">
+<div style="display:flex;justify-content:space-between;font-family:var(--ff-m);font-size:11px;color:var(--dim)"><span>2 ч</span><span>8 ч · смена</span><span>16 ч</span></div>
+<div style="margin-top:16px;font-family:var(--ff-d);font-weight:800;font-size:20px">Выбрано: <span id="hoursOut">8</span> ч</div>
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px">
+<button class="chip" type="button" onclick="document.getElementById('hours').value=2;document.getElementById('hours').dispatchEvent(new Event('input'))">2 часа</button>
+<button class="chip" type="button" onclick="document.getElementById('hours').value=4;document.getElementById('hours').dispatchEvent(new Event('input'))">4 часа</button>
+<button class="chip" type="button" onclick="document.getElementById('hours').value=8;document.getElementById('hours').dispatchEvent(new Event('input'))">смена 8 ч</button>
+<button class="chip" type="button" onclick="document.getElementById('hours').value=12;document.getElementById('hours').dispatchEvent(new Event('input'))">12 часов</button>
+</div>
+</div>
+<div class="calc__o">
+<div><span class="mono" style="color:rgba(242,242,239,.6)">Ориентир по работе</span><div class="calc__sum"><span id="sum">640 р</span></div></div>
+<p class="calc__note" id="note"></p>
+<button class="btn btn--y btn--lg" id="calcGo" type="button">Уточнить в WhatsApp</button>
+</div>
+</div></div></section><section class="sec "><div class="wrap">
+<div class="sec__hd rv"><div><span class="mono">03 — Доставка</span><h2>Почему недорого</h2></div><p>Технику вожу своим транспортом, поэтому доставка дешевле, чем заказ трала на стороне.</p></div>
+<div class="grid3 rv">
+<div class="card"><span class="card__n">01</span><h3>Калинковичи</h3><p>Внутри города доставка самая короткая — от точки дислокации до объекта.</p></div>
+<div class="card"><span class="card__n">02</span><h3>Мозырь и район</h3><p>Считается по расстоянию между объектом и местом стоянки техники.</p></div>
+<div class="card"><span class="card__n">03</span><h3>Что влияет на цену</h3><p>Расстояние, подъезд к участку, тип грунта и объём работ. Называю сумму до выезда.</p></div>
+</div></div></section><section class="sec"><div class="wrap"><div class="cta rv">
+<div><h2>Свободна ли машина завтра</h2><p>Позвоните — скажу по срокам и доставке. Работаю в Калинковичах, Мозыре и районе.</p></div>
+<div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn--k btn--lg" href="tel:+375336522187">+375 (33) 652-21-87</a><a class="btn btn--lg" href="tel:+375295535490" style="background:#fff">+375 (29) 553-54-90</a></div>
+</div></div></section><section class="sec sec--soft" id="zayavka"><div class="wrap">
+<div class="sec__hd rv"><div><span class="mono">Заявка</span><h2>Опишите задачу</h2></div><p>Перезвоню, уточню объём и назову стоимость вместе с доставкой.</p></div>
+<div class="rv" style="max-width:720px">
+<form class="form" data-wa>
+<div class="form__r">
+<div><label>Имя</label><input name="name" placeholder="Как к вам обращаться"></div>
+<div><label>Телефон</label><input name="phone" type="tel" placeholder="+375" required></div>
+</div>
+<div class="form__r">
+<div><label>Задача</label><select name="service"><option>Траншея под фундамент</option><option>Траншея под коммуникации</option><option>Котлован под септик или погреб</option><option>Котлован под пруд или бассейн</option><option>Планировка участка</option><option>Корчевание пней и кустов</option><option>Демонтаж бордюров и бетона</option><option>Другое</option></select></div>
+<div><label>Адрес объекта</label><input name="addr" placeholder="Город, улица"></div>
+</div>
+<label>Комментарий</label>
+<textarea name="msg" placeholder="Размеры, грунт, подъезд, сроки"></textarea>
+<button class="btn btn--k btn--lg" type="submit">Отправить в WhatsApp</button>
+<div class="form__note">Кнопка откроет WhatsApp с готовым текстом заявки. Или звоните: +375 (33) 652-21-87, +375 (29) 553-54-90.</div>
+</form></div></div></section></main>
+<footer class="ft"><div class="wrap"><div class="ft__in"><div><h4>Мишкевич Д. В.</h4><p style="font-size:20px;font-weight:800;color:#fff;font-family:var(--ff-d);text-transform:uppercase">Услуги мини-экскаватора</p><p>Земляные работы в Калинковичах, Мозыре и районе. Траншеи, котлованы, планировка, корчевание, демонтаж.</p></div><div><h4>Связь</h4><a href="tel:+375336522187">+375 (33) 652-21-87</a><a href="tel:+375295535490">+375 (29) 553-54-90</a><a href="https://wa.me/375336522187">WhatsApp</a></div><div><h4>Разделы</h4><a href="index.html">Главная</a><a href="raboty.html">Работы</a><a href="tehnika.html">Техника</a><a href="ceny.html" class="on">Цены</a><a href="geografiya.html">Выезд</a><a href="kontakty.html">Контакты</a></div></div><div class="ft__b"><span>© 2026 Мишкевич Д. В. · Гомельская обл., Калинковичи</span><span>Цены указаны за работу техники, доставка считается отдельно</span></div></div></footer>
+<div class="mbar"><a href="tel:+375336522187">Позвонить</a><a href="#zayavka">Заявка</a></div>
+<script src="assets/js/app.js"></script></body></html>
